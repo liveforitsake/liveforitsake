@@ -1,4 +1,6 @@
 # howdyggiles
+<img width="927" height="182" alt="Photoshop_Flowey_battle_laugh" src="https://github.com/user-attachments/assets/c5543a0a-ef52-4fb9-927b-26a8b60b1015" />
+
 this is a placeholder j needed something to put on my ponytown thing
 
 rentry link will be here when i finish it , eventually
