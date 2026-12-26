@@ -9,7 +9,7 @@
       <br>
      <sup> ⠀ <b>f</b>lowey <i>or</i> dais<b>y<b> —  ✿  <b>minor</b> </sup> <br>
       <sup> <b>he</b><i>it</i> / <b>neos</b> , t<b>masc</b> , abro , cupio<i>romantic</i></sup> <br>
-      <sup> en/br ᴗ <i>mixed</i> ,  </sup> <br>
+      <sup> en/br ᴗ <i>mixed</i> , brasilian </sup> <br>
       <sup> flowey / asriel <b>fic</b>kin ‎‎‎ ‎‎‎ ₍ ˆ ‎‎. ‎‎. ˆ ₎</sup> <br>
       <sup> diagnosed npd + mytho<i>maniac</i></sup> <br>
       <sup> c*h enc <b>always</b> — w2i <b>preferred</b> </sup> <br>
