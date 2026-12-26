@@ -15,8 +15,8 @@
       <sup> c*h enc <b>always</b> — w2i <b>preferred</b> </sup> <br>
       <sup> <b> basic dni criteria , ok ? </sup> <br>
        <br>
-            <details align="center"> <summary> <sup>  oomfies's / familia  </sup>
+            <details align="center"> <summary> <sup>  oomf  </sup>
   </a>
 </summary>
-<sup> <a href="https://github.com/apple-angel">apple</a>  <a href="https://github.com/johnnyscout">mangle</a>
+<sup> <a href="https://github.com/apple-angel">apple</a>  
       <br>
