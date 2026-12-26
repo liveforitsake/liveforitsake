@@ -1,22 +1,22 @@
-<img align="left" src= https://litter.catbox.moe/ju68fucizlo0ohbm.png width="350">
-</div>
-
-<p align="left"> 
-<div>‎‎ ‎‎‎ ‎‎‎ </div>
-  
- <div>‎‎ ‎‎‎ ‎‎‎ </div><div>‎‎ ‎‎‎ ‎‎‎ </div>
-  
- <div>‎‎ ‎‎‎ ‎‎‎ </div>
-
-   
-   ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎    ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎    flowey  ‎ ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ₒᵣ  ‎ ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ daisy
-    ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎    ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎                  ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎  ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎  ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎             ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎       ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎     .  ‎‎   aხr꧐  ‎ ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎   𓈒   ‎ ‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎  𝗯Ꭵ𝗴ꬻd𐑾
-    ‎ ‎‎ ‎‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎    ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎                  ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎  ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎  ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎             ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎       ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎ ‎‎ ‎‎‎   ‎‎‎ ‎ ‎‎ ‎‎‎     ꪦ͏pʛ    ‎‎‎ ‎ ‎‎ ‎‎‎    ‎‎‎ ‎ ‎‎ ‎‎‎    ‎‎‎ ‎ ‎‎ ‎‎‎            ‎‎‎ ‎ ‎‎ ‎‎‎          ‎   ε๑з ‎‎ ‎‎‎
-
-<div>‎‎ ‎‎‎ ‎‎‎ </div>
-  
- <div>‎‎ ‎‎‎ ‎‎‎ </div><div>‎‎ ‎‎‎ ‎‎‎ </div>
-  
- <div>‎‎ ‎‎‎ ‎‎‎ </div><div>‎‎ ‎‎‎ ‎‎‎ </div>
-  
- <div>‎‎ ‎‎‎ ‎‎‎  ‎‎‎‎‎ ‎‎‎ ‎ ‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎ ‎‎‎‎‎‎ ‎ ‎‎ ‎‎‎  ‎‎‎‎‎  ‎ ‎‎‎‎‎‎ ‎‎‎  ‎‎ ‎‎‎  ‎‎‎‎‎  ‎ ‎‎‎‎‎‎ ‎‎‎   
+  <table align="center" cellpadding="0" cellspacing="0">
+<tr>
+<td width="50%" align="center" valign="middle">
+   <br>
+  <img src=https://i.ibb.co/sJCJyqBv/124-Sem-Titulo-20261225225748.png" align="centet" width="355" height="365%"> <br>
+     <sup> art by arrimorr on tumblr/x ok </sup> <br>
+<td width="50%" align="center" valign="middle">
+      <sup> ₍₎ </sup> <br>
+      <br>
+     <sup> ⠀ <b>f</b>lowey <i>or</i> dais<b>y<b> —  ✿  <b>minor</b> </sup> <br>
+      <sup> <b>he</b><i>it</i> / <b>neos</b> , t<b>masc</b> , abro , cupio<i>romantic</i></sup> <br>
+      <sup> en/br ᴗ <i>mixed</i> ,  </sup> <br>
+      <sup> flowey / asriel <b>fic</b>kin ‎‎‎ ‎‎‎ ₍ ˆ ‎‎. ‎‎. ˆ ₎</sup> <br>
+      <sup> diagnosed npd + mytho<i>maniac</i></sup> <br>
+      <sup> c*h enc <b>always</b> — w2i <b>preferred</b> </sup> <br>
+      <sup> <b> basic dni criteria , ok ? </sup> <br>
+       <br>
+            <details align="center"> <summary> <sup>  oomfies's / familia  </sup>
+  </a>
+</summary>
+<sup> <a href="https://github.com/apple-angel">apple</a>  <a href="https://github.com/johnnyscout">mangle</a>
+      <br>
