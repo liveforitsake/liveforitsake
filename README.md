@@ -1,4 +1,4 @@
-<img align="left" src= https://litter.catbox.moe/e4zgnk6t9ggooqwp.png width="350">
+<img align="left" src= https://litter.catbox.moe/ju68fucizlo0ohbm.png width="350">
 </div>
 
 <p align="left"> 
