@@ -12,7 +12,7 @@
       <sup> en/br ᴗ <i>mixed</i> , brasilian </sup> <br>
       <sup> flowey / asriel <b>fic</b>kin ‎‎‎ ‎‎‎ ₍ ˆ ‎‎. ‎‎. ˆ ₎</sup> <br>
       <sup> diagnosed npd + mytho<i>maniac</i></sup> <br>
-      <sup> c*h enc <b>always</b> — w2i <b>preferred</b> </sup> <br>
+      <sup> c*h OK <b>always</b> — w2i <b>preferred</b> </sup> <br>
       <sup> <b> basic dni criteria , ok ? </sup> <br>
        <br>
             <details align="center"> <summary> <sup>  oomf s  </sup>
