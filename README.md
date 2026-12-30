@@ -18,5 +18,5 @@
             <details align="center"> <summary> <sup>  oomf s  </sup>
   </a>
 </summary>
-<sup> <a href="https://github.com/apple-angel">apple</a>  <a href="https://github.com/johnnyscout">mangle</a>
+<sup> <a href="https://github.com/apple-angel">apple</a>  <a href="https://github.com/johnnyscout">mangle</a>  <a href="https://github.com/SubaruStarr">doodle</a>
       <br>
