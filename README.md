@@ -15,8 +15,4 @@
       <sup> c*h OK <b>always</b> — w2i <b>preferred</b> </sup> <br>
       <sup> <b> basic dni criteria  </sup> <br>
        <br>
-            <details align="center"> <summary> <sup>  oomf s  </sup>
-  </a>
-</summary>
-<sup> <a href="https://github.com/apple-angel">apple</a>  <a href="https://github.com/johnnyscout">mangle</a>  <a href="https://github.com/SubaruStarr">doodle</a>
-      <br>
+      
