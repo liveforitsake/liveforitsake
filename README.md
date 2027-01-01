@@ -2,8 +2,8 @@
 <tr>
 <td width="50%" align="center" valign="middle">
    <br>
-  <img src=https://i.ibb.co/sJCJyqBv/124-Sem-Titulo-20261225225748.png" align="centet" width="355" height="365%"> <br>
-     <sup> art by arrimorr on tumblr/x ok </sup> <br>
+  " <a href="https://ibb.co/kgXZ8Fj0"><img src="https://i.ibb.co/kgXZ8Fj0/124-Sem-Titulo-20270101155142.png" alt="124-Sem-Titulo-20270101155142" border="0"></a>" <br>
+     <sup> art by faufaugetsfake on x ok </sup> <br>
 <td width="50%" align="left" valign="right">
       <sup> </sup> <br>
       <br>
